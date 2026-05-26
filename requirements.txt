@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+matplotlib
+gymnasium
+gymnasium[atari]
+ale-py
+opencv-python
+Pillow
+tqdm
+jupyter
+notebook
