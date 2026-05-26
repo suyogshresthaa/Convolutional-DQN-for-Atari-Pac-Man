@@ -83,8 +83,8 @@ The objective is to maximize cumulative future rewards over time.
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
-cd your-repository-name
+git clone https://github.com/suyogshresthaa/Convolutional-DQN-for-Atari-Pac-Man.git
+cd Convolutional-DQN-for-Atari-Pac-Man
 ```
 
 ---
